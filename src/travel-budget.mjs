@@ -1,3 +1,4 @@
+// @ts-self-types="../index.d.ts"
 const text = {
   en: {
     intro: 'Estimate your trip in Thai baht. The amounts shown are examples, so replace them with your own quotes. Food and transport cover one more day than the number of nights. Enter 0 nights for a day trip.',

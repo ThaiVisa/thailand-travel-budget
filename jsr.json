@@ -1,0 +1,17 @@
+{
+  "name": "@thaivisa/thailand-travel-budget",
+  "version": "1.0.0",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/travel-budget.mjs"
+  },
+  "publish": {
+    "include": [
+      "LICENSE",
+      "README.md",
+      "index.d.ts",
+      "jsr.json",
+      "src/**/*.mjs"
+    ]
+  }
+}

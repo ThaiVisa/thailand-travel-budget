@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Thailand Travel Budget Calculator (4-Language THB Estimator)"
+message: "If you use this library or widget, please cite it as below."
+type: software
+authors:
+  - name: "ThaiVisa.net"
+    website: "https://thaivisa.net/"
+repository-code: "https://github.com/ThaiVisa/thailand-travel-budget"
+url: "https://thaivisa.net/tools/developer/"
+license: MIT
+version: "1.0.1"
+date-released: "2026-12-26"
+keywords:
+  - thailand
+  - travel-budget
+  - thb
+  - i18n

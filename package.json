@@ -37,7 +37,7 @@
   "homepage": "https://thaivisa.net/tools/developer/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ThaiVisa/thailand-travel-budget.git"
+    "url": "git+https://github.com/ThaiVisa/thailand-travel-budget.git"
   },
   "bugs": {
     "url": "https://github.com/ThaiVisa/thailand-travel-budget/issues"

@@ -1,0 +1,33 @@
+{
+  "title": "Thailand Travel Budget: Zero-Dependency 4-Language THB Trip Cost Calculator",
+  "upload_type": "software",
+  "description": "<p>Zero-dependency Thailand travel budget calculator (THB) with 4-language (English, Chinese, Japanese, Russian) accessible DOM widget and exact safe-integer arithmetic.</p><p>Maintained by <a href=\"https://thaivisa.net/tools/developer/\">ThaiVisa.net</a>.</p>",
+  "creators": [
+    {
+      "name": "ThaiVisa.net",
+      "affiliation": "ThaiVisa.net"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Thailand",
+    "travel budget",
+    "THB",
+    "JavaScript",
+    "TypeScript",
+    "i18n",
+    "open source"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thaivisa.net/tools/developer/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://jsr.io/@thaivisa/thailand-travel-budget",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}

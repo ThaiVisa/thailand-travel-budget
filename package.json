@@ -1,0 +1,50 @@
+{
+  "name": "thailand-travel-budget",
+  "version": "1.0.0",
+  "description": "Zero-dependency Thailand travel budget calculator (THB) with 4-language (EN/ZH/JA/RU) accessible DOM widget and exact safe-integer arithmetic.",
+  "type": "module",
+  "main": "./src/travel-budget.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/travel-budget.mjs"
+    }
+  },
+  "files": [
+    "src/",
+    "demo/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "thailand",
+    "thailand-travel",
+    "travel-budget",
+    "trip-planner",
+    "thai-baht",
+    "thb",
+    "calculator",
+    "i18n",
+    "vanilla-js",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "homepage": "https://thaivisa.net/tools/developer/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThaiVisa/thailand-travel-budget.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThaiVisa/thailand-travel-budget/issues"
+  },
+  "author": "ThaiVisa.net (https://thaivisa.net/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
